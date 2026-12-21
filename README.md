@@ -14,13 +14,13 @@ ctrl-e
 
 ```bash
 # Move back one word
-alt-b (bash)
+alt-b (bash default)
 esc-b (MacOS)
 ```
 
 ```bash
 # Move forward one word
-alt-f (bash)
+alt-f (bash default)
 esc-f (MacOS)
 ```
 
