@@ -40,6 +40,11 @@ ctrl-k
 ```
 
 ```bash
+# Clear the screen
+ctrl-l
+```
+
+```bash
 # Undo a change
 ctrl-_
 ```
